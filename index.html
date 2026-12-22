@@ -760,8 +760,11 @@ document.getElementById('switchCamera')?.addEventListener('click', async () => {
     nextTrack = newStream.getVideoTracks()[0];
     if (!nextTrack) throw new Error('No alternate camera is available on this device.');
     nextTrack.enabled = cameraOn;
-    const sender = rtcPeer?.getSenders?.().find(item => item.track?.kind === 'video');
-    if (sender) await sender.replaceTrack(nextTrack);
+    // The camera UI script and WebRTC module have separate scopes.
+    // Use the bridge exposed by the WebRTC module instead of referencing rtcPeer here.
+    if (typeof window.__milanReplaceLocalVideoTrack === 'function') {
+      await window.__milanReplaceLocalVideoTrack(nextTrack);
+    }
     const audioTracks = mediaStream.getAudioTracks();
     if (oldTrack) {
       mediaStream.removeTrack(oldTrack);
@@ -992,6 +995,12 @@ let currentRoomId = null, chatAttachedRoomId = null, matchingBusy = false, webrt
 let matchingStoppedByUser = false;
 let blockedUidSet = new Set();
 let rtcPeer = null, remoteVideoEl = null;
+// Safe bridge for the camera-switch handler in the non-module script.
+window.__milanReplaceLocalVideoTrack = async (track) => {
+  const sender = rtcPeer?.getSenders?.().find(item => item.track?.kind === 'video');
+  if (sender) await sender.replaceTrack(track);
+  return Boolean(sender);
+};
 const processedSignalIds = new Set();
 const renderedMessageIds = new Set();
 
