@@ -11,7 +11,7 @@
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(ellipse at 20% 0%,#17385d 0,#06142b 55%);color:var(--text)}
 .top{height:72px;display:flex;align-items:center;justify-content:flex-start;padding:0 24px;border-bottom:1px solid #ffffff18;background:#06142bd9}
 .brand{font-size:25px;font-weight:900;letter-spacing:1px}.brand b{color:var(--orange)}.tag{font-size:12px;color:var(--muted);margin-top:4px;letter-spacing:.5px}.topright{display:flex;align-items:center;gap:14px;margin-left:auto}.brandgroup{display:flex;align-items:center;gap:12px}.brandcopy{display:flex;flex-direction:column}.fs{width:40px;height:40px;display:grid;place-items:center;border:1px solid #ffffff18;border-radius:12px;background:#ffffff08;color:#eaf2ff;cursor:pointer;padding:8px;transition:.2s}.fs:hover{color:var(--orange);border-color:#ff9d2470;background:#ff9d2412}.fs svg,.iconbtn svg,.end svg,.next svg{width:21px;height:21px;display:block;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.wrap{max-width:1500px;margin:0 auto;padding:18px;height:calc(100vh - 72px);min-height:580px}.room{height:100%;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px}.stage,.chat{background:linear-gradient(145deg,#112b4c,#091a34);border:1px solid var(--line);border-radius:15px;min-height:0;box-shadow:0 14px 40px #0004}.stage{position:relative;overflow:hidden;display:flex;flex-direction:column;padding:12px}.stagehead{height:38px;display:flex;align-items:center;justify-content:space-between;padding:0 5px 8px;color:var(--muted);font-size:13px}.videos{position:relative;flex:1;min-height:0;border-radius:11px;overflow:hidden;background:linear-gradient(145deg,#203e60,#071326 70%);border:1px solid #ffffff18}.remote{height:100%;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 35%,#315477,#102541 58%,#071326)}.avatar{width:clamp(90px,13vw,150px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:clamp(42px,6vw,68px);background:linear-gradient(135deg,#315a7d,#132b49);border:3px solid #ffffff30;box-shadow:0 12px 36px #0007}.remoteinfo{text-align:center;margin-top:16px}.remoteinfo strong{display:block;font-size:17px}.remoteinfo span{font-size:12px;color:#c0cee0}.local{position:absolute;right:16px;bottom:16px;width:clamp(115px,19%,205px);aspect-ratio:4/3;border:2px solid var(--orange);border-radius:10px;background:linear-gradient(145deg,#263d55,#0a1729);display:grid;place-items:center;box-shadow:0 7px 22px #0008;overflow:hidden;z-index:4;visibility:visible;opacity:1}.local .person{font-size:35px}.local small{position:absolute;left:8px;bottom:7px;font-size:10px;background:#0008;padding:4px 7px;border-radius:5px}.sidecontrols{position:absolute;left:13px;top:13px;display:flex;flex-direction:column;align-items:center;gap:12px;z-index:5}
+.wrap{max-width:1500px;margin:0 auto;padding:18px;height:calc(100vh - 72px);min-height:580px}.room{height:100%;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px}.stage,.chat{background:linear-gradient(145deg,#112b4c,#091a34);border:1px solid var(--line);border-radius:15px;min-height:0;box-shadow:0 14px 40px #0004}.stage{position:relative;overflow:hidden;display:flex;flex-direction:column;padding:12px}.stagehead{height:38px;display:flex;align-items:center;justify-content:space-between;padding:0 5px 8px;color:var(--muted);font-size:13px}.videos{position:relative;flex:1;min-height:0;border-radius:11px;overflow:hidden;background:linear-gradient(145deg,#203e60,#071326 70%);border:1px solid #ffffff18}.videos::after{content:"MILAN";position:absolute;right:12px;bottom:12px;left:auto;top:auto;transform:none;z-index:3;pointer-events:none;color:rgba(255,255,255,.88);font-size:15px;font-weight:900;letter-spacing:1.6px;text-shadow:0 1px 3px rgba(0,0,0,.55);white-space:nowrap;background:rgba(5,16,32,.42);border:1px solid rgba(255,255,255,.16);border-radius:6px;padding:6px 10px;backdrop-filter:blur(4px)}.remote{height:100%;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 35%,#315477,#102541 58%,#071326)}.avatar{width:clamp(90px,13vw,150px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:clamp(42px,6vw,68px);background:linear-gradient(135deg,#315a7d,#132b49);border:3px solid #ffffff30;box-shadow:0 12px 36px #0007}.remoteinfo{text-align:center;margin-top:16px}.remoteinfo strong{display:block;font-size:17px}.remoteinfo span{font-size:12px;color:#c0cee0}.local{position:absolute;right:16px;bottom:16px;width:clamp(115px,19%,205px);aspect-ratio:4/3;border:2px solid var(--orange);border-radius:10px;background:linear-gradient(145deg,#263d55,#0a1729);display:grid;place-items:center;box-shadow:0 7px 22px #0008;overflow:hidden;z-index:4;visibility:visible;opacity:1}.local .person{font-size:35px}.local::after{content:none!important;display:none!important}.local small{position:absolute;left:8px;bottom:7px;font-size:10px;background:#0008;padding:4px 7px;border-radius:5px}.sidecontrols{position:absolute;left:13px;top:13px;display:flex;flex-direction:column;align-items:center;gap:12px;z-index:5}
 #camera{position:relative;left:auto;bottom:auto;z-index:auto}.fs.video-fs{position:absolute;right:13px;top:13px;z-index:6;width:40px;height:40px;background:#06142b99;backdrop-filter:blur(8px)}.iconbtn{width:38px;height:38px;display:grid;place-items:center;border:1px solid #ffffff1c;border-radius:12px;background:#06142b66;color:#fff;cursor:pointer;position:relative;backdrop-filter:blur(8px)}.iconbtn:hover{background:#ffffff20;border-color:#ff9d2470}.iconbtn.off:after{content:"";position:absolute;width:25px;height:2px;background:#ff515d;transform:rotate(-45deg);border-radius:2px;box-shadow:0 0 3px #000}.callactions{position:static;display:flex;align-items:center;justify-content:center;gap:14px;padding:10px 0 2px;z-index:4}.genderwrap{position:relative}.gender{width:44px;height:44px;display:grid;place-items:center;border:1px solid #ffffff22;border-radius:14px;color:#fff;background:linear-gradient(145deg,#315a83,#173451);cursor:pointer;box-shadow:0 4px 15px #0007}.gender svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.gender:hover{border-color:#ff9d24;background:#25496c}.gendermenu{display:none;position:absolute;bottom:52px;left:50%;transform:translateX(-50%);min-width:165px;padding:7px;background:#0b1e38;border:1px solid #365679;border-radius:12px;box-shadow:0 12px 30px #0009;z-index:10}.gendermenu.open{display:grid;gap:3px}.gendermenu button{border:0;border-radius:7px;background:transparent;color:#eaf2ff;text-align:left;padding:9px 10px;cursor:pointer;font-size:12px}.gendermenu button:hover{background:#244565}.end,.next{width:44px;height:44px;display:grid;place-items:center;border:1px solid #ffffff22;border-radius:14px;color:#fff;cursor:pointer;box-shadow:0 4px 15px #0007;backdrop-filter:blur(8px)}.end{background:linear-gradient(145deg,#f04b59,#c9233d)}.end:hover{background:#ff5260;transform:translateY(-2px)}.next{background:linear-gradient(145deg,#ffad39,#e87913)}.next:hover{filter:brightness(1.12);transform:translateY(-2px)}.stagefoot{height:28px;display:flex;align-items:end;justify-content:center;color:#9eb1ca;font-size:11px}.chat{display:flex;flex-direction:column;padding:15px}.chathead{display:flex;align-items:center;justify-content:space-between;padding-bottom:13px;border-bottom:1px solid var(--line)}.chathead strong{font-size:16px}.messages{flex:1;overflow:auto;padding:15px 2px;display:flex;flex-direction:column;gap:10px}.bubble{max-width:88%;padding:10px 12px;border-radius:12px;background:#1b385b;color:#eaf2ff;font-size:13px;line-height:1.4}.bubble.me{align-self:flex-end;background:#075eb6}.time{display:block;color:#b7c9df;font-size:9px;margin-top:5px}.composer{display:flex;gap:7px;border-top:1px solid var(--line);padding-top:9px;margin-bottom:2px}.composer input{min-width:0;flex:1;background:#07172e;border:1px solid #365679;border-radius:9px;padding:11px;color:#fff;outline:none}.composer button{width:42px;height:40px;display:grid;place-items:center;border:0;border-radius:10px;background:var(--blue);color:#fff;cursor:pointer}.composer button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.note{text-align:center;color:#849ab6;font-size:10px;margin:10px 0 0}
 .local video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none;background:#07152f;z-index:1}.local video.is-active{display:block}.local .person{position:relative;z-index:2}.local .person.is-hidden{display:none}.local small{z-index:3}
 @media(max-width:760px){
@@ -44,6 +44,14 @@ body.fullscreen-mode.fs-controls-hidden .fs.video-fs,body.fullscreen-mode.fs-con
 .account-btn{width:40px;height:40px;display:grid;place-items:center;border:1px solid #ffffff30;border-radius:12px;background:#06142b99;color:#fff;cursor:pointer}.account-btn:hover{color:var(--orange);border-color:#ff9d2470;background:#ff9d2412}.account-btn svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.account-panel{display:none;position:fixed;inset:0;z-index:20000;background:#020916c9;backdrop-filter:blur(5px);align-items:center;justify-content:center;padding:18px}.account-panel.open{display:flex}.account-card{position:relative;width:min(360px,100%);padding:28px 22px 22px;border:1px solid #365679;border-radius:18px;background:linear-gradient(145deg,#142e50,#081a33);box-shadow:0 20px 60px #000a;text-align:center}.account-close{position:absolute;right:12px;top:12px;border:0;background:transparent;color:#dce8f7;font-size:20px;cursor:pointer}.account-mark{font-size:22px;font-weight:900;letter-spacing:1px}.account-mark span{color:var(--orange)}.account-card h2{margin:16px 0 7px;font-size:20px}.account-card p{margin:0 0 20px;color:#b6c7dc;font-size:13px}.account-actions{display:flex;gap:10px}.account-actions button{flex:1;padding:11px 12px;border:1px solid #ff9d24;border-radius:9px;background:#ff9d24;color:#07152f;font-weight:700;cursor:pointer}.account-actions button+button{background:#102747;color:#fff;border-color:#527093}#accountGoogle{background:#fff!important;color:#3c4043!important;border:1px solid #dadce0!important;box-shadow:0 1px 2px #0002}#accountGoogle:hover{background:#f8faff!important;border-color:#c6c6c6!important}.account-card small{display:block;margin-top:15px;color:#a9bad1;font-size:11px;line-height:1.5}
 .account-form{display:grid;gap:10px;margin:16px 0 10px}.account-form input{width:100%;padding:12px 13px;border-radius:10px;border:1px solid #456384;background:#071a32;color:#fff;font-size:14px;outline:none}.account-form input:focus{border-color:#ff9d24}.account-form button,#accountLogout{padding:12px;border:0;border-radius:10px;background:#ff9d24;color:#07152f;font-weight:800;cursor:pointer}#accountLogout{width:100%;margin-top:10px;background:#29496d;color:#fff;border:1px solid #527093}
 .user-badge{font-size:11px;color:#8ee5b0;background:#0b263b;border:1px solid #2b5475;padding:6px 10px;border-radius:999px;max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.account-signed-in{display:none;text-align:center;padding:18px 8px 4px}.account-signed-in .account-avatar{width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;background:linear-gradient(135deg,#ff9d24,#ffbd62);color:#07152f;font-size:30px;font-weight:900;border:3px solid #fff3;box-shadow:0 8px 24px #0004}.account-signed-in .account-user-name{font-size:20px;font-weight:800;color:#fff;margin:0 0 8px;overflow-wrap:anywhere}.account-signed-in .account-user-status{font-size:12px;color:#a9bad1;margin:0 0 18px}.account-signed-in #accountLogout{max-width:100%;margin-top:8px}.account-card.is-signed-in #accountForm,.account-card.is-signed-in .account-actions,.account-card.is-signed-in #accountMessage{display:none!important}.account-card.is-signed-in .account-signed-in{display:block}
+/* Keep the signed-in account view minimal: avatar, name and logout only. */
+.account-card.is-signed-in .account-mark,
+.account-card.is-signed-in #accountTitle,
+.account-card.is-signed-in #accountIntro,
+.account-card.is-signed-in .account-user-status,
+.account-card.is-signed-in #accountMessage{display:none!important}
+html[data-theme="light"] .account-signed-in .account-user-name{color:#172b45!important}html[data-theme="light"] .account-signed-in .account-user-status{color:#60738a!important}
 
 /* Standalone Welcome View (surgical addition keeping existing live room intact) */
 .milan-welcome-page{min-height:100vh;background:#041226;color:#f3f7ff;display:flex;flex-direction:column;justify-content:space-between}
@@ -177,6 +185,55 @@ body.fullscreen-mode .composer button svg path:nth-child(2){display:none!importa
 
 /* Swipe up on the video area to find the next MILAN user. */
 #videos{touch-action:none}
+
+/* MILAN global theme selector: applies to welcome, live room and account UI */
+.milan-theme-widget{position:fixed;left:18px;bottom:18px;right:auto;top:auto;z-index:30000;font-family:Arial,Helvetica,sans-serif}
+.milan-theme-trigger{display:flex;align-items:center;gap:8px;border:1px solid #ffffff35;border-radius:999px;padding:10px 14px;background:#102747;color:#f4f7ff;box-shadow:0 6px 22px #0005;font-size:12px;font-weight:700;cursor:pointer}
+.milan-theme-trigger svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8}
+.milan-theme-menu{display:none;position:absolute;left:0;bottom:48px;right:auto;top:auto;min-width:158px;padding:6px;border:1px solid #365679;border-radius:13px;background:#102747;box-shadow:0 12px 32px #0007}
+.milan-theme-menu.open{display:grid;gap:3px}
+.milan-theme-menu button{border:0;border-radius:8px;padding:10px 12px;text-align:left;background:transparent;color:#f4f7ff;font-size:13px;cursor:pointer}
+.milan-theme-menu button:hover,.milan-theme-menu button[aria-checked="true"]{background:#244565}
+html[data-theme="light"] body{background:#f3f6fa!important;color:#172b45!important}
+html[data-theme="light"] .top{background:#fff!important;border-bottom-color:#dce4ed!important}
+html[data-theme="light"] .stage,html[data-theme="light"] .chat{background:linear-gradient(145deg,#fff,#f4f7fb)!important;border-color:#d7e0eb!important;box-shadow:0 10px 30px #1d355510!important}
+html[data-theme="light"] .stagehead,html[data-theme="light"] .stagefoot,html[data-theme="light"] .tag,html[data-theme="light"] .note{color:#64758a!important}
+html[data-theme="light"] .chathead{color:#172b45!important;border-color:#d7e0eb!important}
+html[data-theme="light"] .bubble{background:#e7eef7!important;color:#203650!important}
+html[data-theme="light"] .bubble.me{background:#d9eaff!important;color:#123d70!important}
+html[data-theme="light"] .time{color:#657990!important}
+html[data-theme="light"] .composer{border-color:#d7e0eb!important}
+html[data-theme="light"] .composer input,html[data-theme="light"] .account-form input{background:#fff!important;color:#172b45!important;border-color:#c8d4e2!important}
+html[data-theme="light"] .fs,html[data-theme="light"] .account-btn{background:#f2f6fb!important;color:#203650!important;border-color:#d5dfeb!important}
+html[data-theme="light"] .account-card{background:linear-gradient(145deg,#fff,#f2f6fb)!important;color:#172b45!important;border-color:#d5dfeb!important}
+html[data-theme="light"] .account-card p,html[data-theme="light"] .account-card small{color:#60738a!important}
+html[data-theme="light"] .account-close{color:#203650!important}
+html[data-theme="light"] .account-actions button+button{background:#e8eef6!important;color:#203650!important;border-color:#c7d3e1!important}
+html[data-theme="light"] .user-badge{background:#e9f7ef!important;color:#17623a!important;border-color:#b8e2c8!important}
+/* Welcome page light palette */
+html[data-theme="light"] .mw-nav{background:#fff!important;border-color:#e0e7ef!important}
+html[data-theme="light"] .mw-brand{color:#102746!important}
+html[data-theme="light"] .mw-india,html[data-theme="light"] .mw-navlinks a{color:#29415e!important}
+html[data-theme="light"] .mw-hero-wrap{background:linear-gradient(115deg,#f5f8fc,#fff 58%,#fff8ed)!important;border-color:#e4eaf1!important}
+html[data-theme="light"] .mw-eyebrow{color:#64758a!important}
+html[data-theme="light"] .mw-desc{color:#52677f!important}
+html[data-theme="light"] .mw-preview{background:#fff!important;border-color:#dce5ef!important;box-shadow:0 20px 50px #17375d18!important}
+html[data-theme="light"] .mw-preview-top{color:#61758d!important}
+html[data-theme="light"] .mw-trust{background:#fff!important}
+html[data-theme="light"] .mw-card{background:#fff!important;border-color:#dce5ef!important;box-shadow:0 8px 24px #17375d0b!important}
+html[data-theme="light"] .mw-card h3{color:#172f4d!important}
+html[data-theme="light"] .mw-card p{color:#63758a!important}
+html[data-theme="light"] .mw-how{background:#eef3f8!important}
+html[data-theme="light"] .mw-how h2{color:#102746!important}
+html[data-theme="light"] .mw-how> .mw-how-inner>p,html[data-theme="light"] .mw-step p{color:#60738a!important}
+html[data-theme="light"] .mw-step{background:#fff!important;border-color:#dce5ef!important}
+html[data-theme="light"] .mw-footer{background:#102746!important;color:#d5e2f0!important}
+html[data-theme="light"] .milan-theme-trigger{background:#fff;color:#203650;border-color:#d3deea;box-shadow:0 6px 22px #1d35551c}
+html[data-theme="light"] .milan-theme-menu{background:#fff;border-color:#d3deea;box-shadow:0 12px 32px #1d355522}
+html[data-theme="light"] .milan-theme-menu button{color:#203650}
+html[data-theme="light"] .milan-theme-menu button:hover,html[data-theme="light"] .milan-theme-menu button[aria-checked="true"]{background:#eaf1f8}
+@media(max-width:560px){.milan-theme-widget{left:12px;bottom:12px;right:auto;top:auto}.milan-theme-menu{left:0;bottom:44px;right:auto;top:auto}.milan-theme-trigger{padding:9px 12px}}
+
 </style>
 <style data-milan-new-welcome="true">
 /* MILAN welcome page: reference-inspired navigation, split hero, feature row and explainer. */
@@ -380,9 +437,73 @@ body.fullscreen-mode .messages .time{
 .local .switch-camera-btn:hover{background:#087cff}
 .local .switch-camera-btn svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 </style>
+
+<style id="milan-theme-surface-polish">
+/* Cohesive MILAN palette: age dialog, live video canvas and all welcome-page edges. */
+:root{--milan-navy:#07152f;--milan-panel:#10294b;--milan-blue:#087cff;--milan-orange:#ff9d24;}
+/* Keep the welcome page background consistent right to every viewport edge. */
+body.welcome-view-active,#milanWelcome{background-color:var(--milan-navy)!important;}
+#milanWelcome{min-height:100vh;width:100%;}
+.mw-nav,.mw-hero-wrap,.mw-trust,.mw-how,.mw-footer{border-radius:0!important;}
+.mw-nav{max-width:none!important;padding-left:max(22px,calc((100vw - 1290px)/2))!important;padding-right:max(22px,calc((100vw - 1290px)/2))!important;}
+/* Age and legal dialogs use the same MILAN navy / blue / orange identity. */
+.milan-modal{border:1px solid #31577f!important;border-top:3px solid var(--milan-orange)!important;background:linear-gradient(145deg,#10294b 0%,#07152f 100%)!important;color:#f4f7ff!important;box-shadow:0 24px 80px #020b1bcc!important;}
+.milan-modal h2{color:#fff!important;}
+.milan-modal p{color:#c7d7ea!important;}
+.milan-modal-kicker{color:#ffb34f!important;}
+.milan-modal-close{background:#17385d!important;border-color:#42658a!important;color:#f4f7ff!important;}
+.milan-age-secondary{background:#17385d!important;border-color:#42658a!important;color:#f4f7ff!important;}
+.milan-age-secondary:hover{background:#214a75!important;}
+.milan-modal-primary{background:linear-gradient(135deg,#ffb13f,#ff941f)!important;color:#102746!important;}
+.milan-modal input{background:#071a33!important;color:#f4f7ff!important;border:1px solid #42658a!important;border-radius:9px!important;padding:11px!important;color-scheme:dark;}
+/* Video screen: make the video frame and its surrounding surfaces theme-aware. */
+.stage,.chat{border-color:var(--line);}
+.videos{background:linear-gradient(145deg,#17385d,#07152f 78%)!important;}
+.remote{background:radial-gradient(ellipse at 50% 35%,#315477,#102541 58%,#071326)!important;}
+.local{border-color:var(--orange)!important;}
+html[data-theme="light"] body.welcome-view-active,#milanWelcome{background-color:#f1f5fa!important;}
+html[data-theme="light"] #milanWelcome{background-image:linear-gradient(135deg,#eef3f9 0%,#f8fafc 52%,#fff5e8 100%)!important;color:#172f4d!important;}
+html[data-theme="light"] body.welcome-view-active{background:#f1f5fa!important;}
+html[data-theme="light"] .mw-nav{background:#fff!important;border-bottom:1px solid #dce5ef!important;}
+html[data-theme="light"] .mw-hero-wrap{background:linear-gradient(115deg,#edf3fa 0%,#fff 58%,#fff5e8 100%)!important;border-color:#dce5ef!important;}
+html[data-theme="light"] .mw-trust{background:#fff!important;}
+html[data-theme="light"] .mw-how{background:#edf2f8!important;}
+html[data-theme="light"] .mw-footer{background:#10294b!important;color:#dce8f5!important;}
+html[data-theme="light"] .milan-modal{background:linear-gradient(145deg,#fff 0%,#f1f5fa 100%)!important;border-color:#cbd8e7!important;border-top-color:#ff9d24!important;color:#172f4d!important;box-shadow:0 24px 80px #17375d30!important;}
+html[data-theme="light"] .milan-modal h2{color:#102746!important;}
+html[data-theme="light"] .milan-modal p{color:#52677f!important;}
+html[data-theme="light"] .milan-modal small{color:#657990!important;}
+html[data-theme="light"] .milan-modal-close{background:#edf3f9!important;border-color:#d2deeb!important;color:#203650!important;}
+html[data-theme="light"] .milan-age-secondary{background:#eaf1f8!important;border-color:#cbd8e7!important;color:#203650!important;}
+html[data-theme="light"] .milan-age-secondary:hover{background:#dce8f5!important;}
+html[data-theme="light"] .milan-modal input{background:#fff!important;color:#172f4d!important;border-color:#c5d3e2!important;color-scheme:light;}
+html[data-theme="light"] .videos{background:linear-gradient(145deg,#dce8f5,#c8d9eb)!important;border-color:#c4d3e3!important;}
+html[data-theme="light"] .remote{background:radial-gradient(ellipse at 50% 35%,#d8e6f3,#b7cce1 58%,#91abc7)!important;}
+html[data-theme="light"] .local{background:linear-gradient(145deg,#dce8f5,#b9cde1)!important;border-color:#ff9d24!important;}
+html[data-theme="light"] .fs.video-fs,html[data-theme="light"] .iconbtn{background:#10294bcc!important;color:#fff!important;border-color:#ffffff55!important;}
+html[data-theme="light"] .gender{background:linear-gradient(145deg,#315a83,#173451)!important;color:#fff!important;}
+html[data-theme="light"] .gendermenu{background:#fff!important;border-color:#cbd8e7!important;}
+html[data-theme="light"] .gendermenu button{color:#203650!important;}
+html[data-theme="light"] .gendermenu button:hover{background:#eaf1f8!important;}
+</style>
+
+
+<style id="milan-ended-screen-only-polish">
+/* Call-ended placeholder only: reuse the searching handshake artwork without motion. */
+.remote .milan-ended-state{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:min(92%,420px);padding:20px;text-align:center}
+.remote .milan-ended-logo{width:116px;height:116px;display:grid;place-items:center;border-radius:27px;background:linear-gradient(145deg,#0d2547,#061326);border:1.5px solid #ff9d2488;box-shadow:0 12px 32px #0005,0 0 22px #ff9d2422}
+.remote .milan-ended-logo svg{width:92px;height:92px;display:block}
+.remote .milan-ended-logo svg *{animation:none!important}
+.remote .milan-ended-title{color:#fff;font-size:clamp(17px,2vw,21px);font-weight:800;letter-spacing:.1px}
+.remote .milan-ended-copy{max-width:330px;color:#c0cee0;font-size:13px;line-height:1.55}
+.remote .milan-ended-title{font-size:12px;font-weight:600;color:#dce8f5;letter-spacing:.1px}
+.remote .milan-ended-copy{max-width:330px;color:#c0cee0;font-size:13px;font-weight:600;line-height:1.5}
+html[data-theme="light"] .remote .milan-ended-copy{color:#52677f}
+html[data-theme="light"] .remote .milan-ended-title{color:#173451}
+html[data-theme="light"] .remote .milan-ended-copy{color:#52677f}
+</style>
 </head>
 <body class="welcome-view-active">
-<script>try { sessionStorage.removeItem("milanAgeGatePassed"); } catch (_) {}</script>
 <main aria-label="MILAN welcome page" id="milanWelcome">
 <nav aria-label="Main navigation" class="mw-nav">
 <a aria-label="MILAN home" class="mw-brand" href="#top">MI<span>LAN</span></a>
@@ -480,15 +601,21 @@ body.fullscreen-mode .messages .time{
 <button id="accountGoogle" type="button" aria-label="Continue with Google"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 48 48" style="display:inline-block;vertical-align:middle;margin-right:8px"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.75 7.18l7.27 5.64c4.25-3.92 7.52-9.72 7.52-17.29z"/><path fill="#FBBC05" d="M10.54 28.59A14.4 14.4 0 0 1 9.75 24c0-1.59.27-3.13.76-4.59l-7.98-6.19A23.9 23.9 0 0 0 0 24c0 3.87.93 7.53 2.56 10.78l7.98-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.91-5.81l-7.27-5.64c-2.02 1.36-4.61 2.17-8.64 2.17-6.26 0-11.57-4.22-13.46-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Google Login</button>
 <button id="accountSignup" type="button">Sign Up</button>
 </div>
-<button id="accountLogout" style="display:none" type="button">Logout</button>
+<div class="account-signed-in" id="accountSignedIn" aria-live="polite">
+  <div class="account-avatar" id="accountAvatar">?</div>
+  <div class="account-user-name" id="accountUserName">Your Name</div>
+  <p class="account-user-status">You are signed in to MILAN</p>
+  <button id="accountLogout" type="button">Logout</button>
+</div>
 <small id="accountMessage">Sign in to connect live sessions and matching.</small>
 </div>
 </div>
 <main class="wrap">
 <section class="room" id="room">
 <section class="stage" id="stage">
-<div class="stagehead"><span>Connect Beyond Boundaries</span><span id="roomTag" style="font-size:11px;color:#8ee5b0"></span></div>
+<div class="stagehead"><span>Connect Beyond Boundaries</span></div>
 <div class="videos" id="videos">
+<span id="roomTag" style="position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:8;font-size:12px;color:#ffffff;display:none;flex-direction:row;flex-wrap:nowrap;align-items:center;justify-content:center;gap:6px;width:max-content;max-width:calc(100% - 110px);white-space:nowrap;padding:5px 10px;border-radius:18px;background:rgba(5,16,31,.62);pointer-events:none"></span>
 <button aria-label="Full screen" class="fs video-fs" id="fsBtn" title="Full screen" type="button">
 <svg viewbox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5"></path></svg>
 </button>
@@ -651,7 +778,7 @@ function startPreviewSession() {
 
 let mediaStream = null, micOn = true, cameraOn = true;
 function setToggle(btn, on, label) { btn.classList.toggle('off', !on); btn.setAttribute('aria-pressed', String(on)); btn.title = label + (on ? ' on' : ' off'); }
-function updateStatus(message) { if (status) status.textContent = message; }
+function updateStatus(message) { if (status) { const ended = String(message || "").startsWith("Call ended"); status.style.display = ended ? "none" : ""; if (!ended) status.textContent = message; } }
 
 async function ensureLocalMedia() {
   // Always reconnect an existing live stream to the corner self-view preview.
@@ -910,7 +1037,11 @@ document.getElementById('milanAgeContinue')?.addEventListener('click', () => {
     input.value = '';
     return;
   }
-  sessionStorage.setItem('milanAgeGatePassed', 'yes');
+  try {
+    const uid = window.__milanCurrentUid || '';
+    if (uid) localStorage.setItem('milanAgeGatePassed_' + uid, 'yes');
+    else localStorage.setItem('milanAgeGatePendingAccount', 'yes');
+  } catch (_) {}
   document.getElementById('milanAgeGate').hidden = true;
   enterMilanRoomFromWelcome();
 });
@@ -977,7 +1108,7 @@ document.getElementById('reportCancel').addEventListener('click', () => reportPa
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-import { getFirestore, collection, addDoc, doc, setDoc, getDocs, updateDoc, deleteDoc, query, where, orderBy, onSnapshot, serverTimestamp, runTransaction } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { getFirestore, collection, addDoc, doc, setDoc, getDoc, getDocs, updateDoc, deleteDoc, query, where, orderBy, onSnapshot, serverTimestamp, runTransaction } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyC-sJPZ8spQMTAw6HAwnK0awiNgSj9dKPw",
@@ -994,6 +1125,7 @@ const accountAuth = getAuth(accountApp);
 const accountDb = getFirestore(accountApp);
 
 let signedInUser = null, activeSessionRef = null;
+let milanPresenceHeartbeat = null;
 function currentPreviewSession() { return window.__milanPreviewSession || null; }
 
 async function createServerSession(user, session) {
@@ -1009,6 +1141,16 @@ async function createServerSession(user, session) {
       updatedAt: serverTimestamp()
     });
     activeSessionRef = ref;
+    if (milanPresenceHeartbeat) clearInterval(milanPresenceHeartbeat);
+    // Refresh presence while this signed-in app session remains open.
+    milanPresenceHeartbeat = setInterval(async () => {
+      if (!activeSessionRef || !signedInUser || signedInUser.uid !== user.uid) return;
+      try {
+        await updateDoc(activeSessionRef, { state: "active", updatedAt: serverTimestamp() });
+      } catch (err) {
+        console.warn("MILAN presence heartbeat:", err?.code || err);
+      }
+    }, 45000);
   } catch (err) {
     if (err?.code === "permission-denied") {
       console.warn("createServerSession skipped (check Firestore rules for liveSessions).");
@@ -1019,6 +1161,7 @@ async function createServerSession(user, session) {
 }
 
 async function closeServerSession(session) {
+  if (milanPresenceHeartbeat) { clearInterval(milanPresenceHeartbeat); milanPresenceHeartbeat = null; }
   if (!signedInUser || !session) return;
   const ref = activeSessionRef || doc(accountDb, "liveSessions", session.id);
   try {
@@ -1027,6 +1170,42 @@ async function closeServerSession(session) {
     console.warn("closeServerSession:", err);
   }
   activeSessionRef = null;
+}
+
+// Count distinct signed-in users with a recently refreshed active MILAN session.
+// Old records are ignored after 2 minutes, even if a browser closed unexpectedly.
+let milanOnlineCountUnsub = null;
+function startMilanOnlineCount() {
+  if (milanOnlineCountUnsub) return;
+  const countEl = document.getElementById("milanEndedOnlineCount");
+  if (!countEl) return;
+  let latestPresenceDocs = [];
+  const renderRecentOnlineCount = () => {
+    const cutoff = Date.now() - 120000;
+    const activeUsers = new Set();
+    latestPresenceDocs.forEach((data) => {
+      const updatedAt = data.updatedAt;
+      const updatedMs = updatedAt && typeof updatedAt.toMillis === "function" ? updatedAt.toMillis() : 0;
+      const uid = data.uid || data.ownerUid;
+      if (uid && updatedMs >= cutoff) activeUsers.add(uid);
+    });
+    const current = document.getElementById("milanEndedOnlineCount");
+    if (current) current.textContent = `${activeUsers.size} ${activeUsers.size === 1 ? "user" : "users"} online on MILAN`;
+  };
+  milanOnlineCountUnsub = onSnapshot(
+    query(collection(accountDb, "liveSessions"), where("state", "==", "active")),
+    (snapshot) => {
+      latestPresenceDocs = snapshot.docs.map((item) => item.data());
+      renderRecentOnlineCount();
+    },
+    (error) => {
+      console.warn("MILAN online count unavailable:", error?.code || error);
+      const current = document.getElementById("milanEndedOnlineCount");
+      if (current) current.textContent = "Online count unavailable";
+    }
+  );
+  // Re-evaluate expiry even when Firestore has no new snapshot.
+  setInterval(renderRecentOnlineCount, 15000);
 }
 
 const remoteContainerEl = document.querySelector(".remote");
@@ -1038,8 +1217,14 @@ const roomTagEl = document.getElementById("roomTag");
 const matchLoaderEl = document.getElementById("milanMatchLoader");
 const matchLabelEl = document.getElementById("milanMatchLabel");
 function setMatchLoader(active, text = "Finding someone on MILAN…") {
+  // Once the user ends a call, late async matching callbacks must not
+  // bring the animated loader back over the static ended-call logo.
+  if (active && matchingStoppedByUser) return;
   if (matchLabelEl) matchLabelEl.textContent = text;
-  if (matchLoaderEl) matchLoaderEl.classList.toggle("is-active", Boolean(active));
+  if (matchLoaderEl) {
+    matchLoaderEl.classList.toggle("is-active", Boolean(active));
+    matchLoaderEl.style.display = active ? "" : "none";
+  }
 }
 
 let queueUnsub = null, roomUnsub = null, roomChatUnsub = null, roomSignalUnsub = null, matchPollTimer = null;
@@ -1095,6 +1280,27 @@ function restoreRemotePlaceholder(titleText, subText) {
     remoteVideoEl = null;
   }
   if (remoteContainerEl) {
+    // Only the ended-call idle state gets the calm, static MILAN handshake mark.
+    if (subText === "Call ended") {
+      const sourceLogo = document.querySelector("#milanMatchLoader .milan-logo-badge svg");
+      const logo = sourceLogo ? sourceLogo.cloneNode(true) : null;
+      // Freeze every animated loader layer before displaying the static ended-call logo.
+      if (logo) {
+        logo.style.setProperty("animation", "none", "important");
+        logo.querySelectorAll("*").forEach((part) => {
+          part.style.setProperty("animation", "none", "important");
+          part.style.setProperty("transition", "none", "important");
+        });
+      }
+      const endedMarkup = document.createElement("div");
+      endedMarkup.className = "milan-ended-state";
+      endedMarkup.innerHTML = '<div class="milan-ended-logo"></div><div class="milan-ended-copy">Call ended · Click Next to start a new match</div><strong class="milan-ended-title" id="milanEndedOnlineCount">Checking online users…</strong>';
+      const logoHolder = endedMarkup.querySelector(".milan-ended-logo");
+      if (logo && logoHolder) { logo.setAttribute("aria-label", "MILAN handshake logo"); logoHolder.appendChild(logo); }
+      remoteContainerEl.replaceChildren(endedMarkup);
+      startMilanOnlineCount();
+      return;
+    }
     remoteContainerEl.innerHTML = '<div><div class="avatar">👤</div><div class="remoteinfo"><strong></strong><span></span></div></div>';
     const t = remoteContainerEl.querySelector(".remoteinfo strong");
     const s = remoteContainerEl.querySelector(".remoteinfo span");
@@ -1373,14 +1579,50 @@ function attachRoomListener(roomId, myUid) {
   if (currentRoomId === roomId && roomUnsub) return;
   if (roomUnsub) { roomUnsub(); roomUnsub = null; }
   currentRoomId = roomId;
-  if (roomTagEl) roomTagEl.textContent = "Room: " + roomId.slice(0, 12) + "…";
+  if (roomTagEl) { roomTagEl.textContent = ""; roomTagEl.style.display = "none"; }
 
   roomUnsub = onSnapshot(
     doc(accountDb, "matchRooms", roomId),
     async (snap) => {
       if (!snap.exists()) return;
       const room = snap.data() || {};
-      const partnerUid = room.userA === myUid ? room.userB : room.userA;
+      const partnerIsA = room.userA !== myUid;
+      const partnerUid = partnerIsA ? room.userA : room.userB;
+      const partnerName = (partnerIsA ? room.userAName : room.userBName) || "";
+      const partnerCountry = (partnerIsA ? room.userACountryName : room.userBCountryName)
+        || (partnerIsA ? room.userACountry : room.userBCountry) || "";
+      const partnerCountryCode = String((partnerIsA ? room.userACountryCode : room.userBCountryCode) || "").trim().toLowerCase();
+      if (roomTagEl) {
+        roomTagEl.replaceChildren();
+        if (partnerName) {
+          const nameNode = document.createElement("span");
+          nameNode.textContent = partnerName;
+          roomTagEl.appendChild(nameNode);
+        }
+        if (partnerCountry) {
+          if (partnerName) {
+            const separator = document.createElement("span");
+            separator.textContent = "·";
+            separator.style.opacity = ".75";
+            roomTagEl.appendChild(separator);
+          }
+          if (/^[a-z]{2}$/.test(partnerCountryCode)) {
+            const flagImage = document.createElement("img");
+            flagImage.src = `https://flagcdn.com/24x18/${partnerCountryCode}.png`;
+            flagImage.alt = "";
+            flagImage.width = 18;
+            flagImage.height = 14;
+            flagImage.style.objectFit = "cover";
+            flagImage.style.borderRadius = "2px";
+            flagImage.style.display = "inline-block";
+            roomTagEl.appendChild(flagImage);
+          }
+          const countryNode = document.createElement("span");
+          countryNode.textContent = partnerCountry.replace(/^[\u{1F1E6}-\u{1F1FF}]{2}\s*/u, "");
+          roomTagEl.appendChild(countryNode);
+        }
+        roomTagEl.style.display = roomTagEl.childNodes.length ? "inline-flex" : "none";
+      }
 
       if (partnerUid && blockedUidSet.has(partnerUid)) {
         await leaveCurrentRoom(true);
@@ -1443,9 +1685,17 @@ async function claimMatchAtomically(myUid, candidateUid) {
   }
 
   const [sortedA, sortedB] = [myUid, candidateUid].sort();
+  const queueForA = sortedA === myUid ? myData : candData;
+  const queueForB = sortedB === myUid ? myData : candData;
   const roomPayload = {
     userA: sortedA,
     userB: sortedB,
+    userAName: queueForA.displayName || "",
+    userBName: queueForB.displayName || "",
+    userACountry: queueForA.countryName || queueForA.country || "",
+    userBCountry: queueForB.countryName || queueForB.country || "",
+    userACountryCode: queueForA.countryCode || "",
+    userBCountryCode: queueForB.countryCode || "",
     participants: [sortedA, sortedB],
     status: "active",
     updatedAt: serverTimestamp()
@@ -1486,6 +1736,8 @@ async function startMatching() {
   updateStatus("Searching for an available partner…");
 
   try {
+    // Finish country lookup before entering the queue so the match room receives the country code.
+    if (!currentAccountCountryCode) await detectAndSaveAccountCountry(signedInUser);
     const myQueueRef = doc(accountDb, "matchQueue", myUid);
     await setDoc(myQueueRef, {
       uid: myUid,
@@ -1493,6 +1745,10 @@ async function startMatching() {
       roomId: "",
       matchedWith: "",
       gender: window.__milanSelectedGender || "Prefer not to say",
+      displayName: currentAccountDisplayName || signedInUser.displayName || "",
+      country: currentAccountCountry || "",
+      countryName: currentAccountCountryName || "",
+      countryCode: currentAccountCountryCode || "",
       updatedAt: serverTimestamp()
     });
     // If End was pressed while the queue write was pending, remove it and stop.
@@ -1615,6 +1871,120 @@ const accountLogoutBtn = document.getElementById("accountLogout");
 const accountGoogleBtn = document.getElementById("accountGoogle");
 const accountSignupBtn = document.getElementById("accountSignup");
 const accountFormEl = document.getElementById("accountForm");
+const accountCardEl = document.querySelector(".account-card");
+const accountSignedInEl = document.getElementById("accountSignedIn");
+const accountAvatarEl = document.getElementById("accountAvatar");
+const accountUserNameEl = document.getElementById("accountUserName");
+let currentAccountDisplayName = "";
+let currentAccountCountry = "";
+let currentAccountCountryName = "";
+let currentAccountCountryCode = "";
+let countryLookupInProgressForUid = "";
+
+function countryFlagFromCode(code) {
+  const value = String(code || "").trim().toUpperCase();
+  if (!/^[A-Z]{2}$/.test(value)) return "";
+  return String.fromCodePoint(...Array.from(value, ch => 127397 + ch.charCodeAt(0)));
+}
+
+async function detectAndSaveAccountCountry(user) {
+  if (!user?.uid || countryLookupInProgressForUid === user.uid) return;
+  countryLookupInProgressForUid = user.uid;
+  try {
+    // Country-only IP lookup; no GPS or precise location is requested.
+    let countryName = "";
+    let countryCode = "";
+    const endpoints = [
+      async () => {
+        const response = await fetch("https://ipapi.co/json/", { cache: "no-store" });
+        if (!response.ok) throw new Error("ipapi lookup unavailable");
+        const data = await response.json();
+        return { name: data.country_name, code: data.country_code };
+      },
+      async () => {
+        const response = await fetch("https://ipwho.is/", { cache: "no-store" });
+        if (!response.ok) throw new Error("ipwho lookup unavailable");
+        const data = await response.json();
+        if (data?.success === false) throw new Error("ipwho lookup failed");
+        return { name: data.country, code: data.country_code };
+      }
+    ];
+    for (const lookup of endpoints) {
+      try {
+        const result = await lookup();
+        countryName = String(result?.name || "").trim();
+        countryCode = String(result?.code || "").trim().toUpperCase();
+        if (countryName && /^[A-Z]{2}$/.test(countryCode)) break;
+        countryName = "";
+        countryCode = "";
+      } catch (lookupError) {
+        console.warn("Country lookup attempt failed:", lookupError?.message || lookupError);
+      }
+    }
+    if (!countryName || !countryCode || signedInUser?.uid !== user.uid) return;
+    const countryDisplay = `${countryFlagFromCode(countryCode)} ${countryName}`.trim();
+    currentAccountCountry = countryDisplay;
+    currentAccountCountryName = countryName;
+    currentAccountCountryCode = countryCode;
+    await setDoc(doc(accountDb, "users", user.uid), {
+      country: countryDisplay,
+      countryName,
+      countryCode,
+      countryUpdatedAt: serverTimestamp()
+    }, { merge: true });
+    // Keep an already-created waiting queue record in sync as well.
+    await setDoc(doc(accountDb, "matchQueue", user.uid), {
+      country: countryDisplay,
+      countryName,
+      countryCode,
+      updatedAt: serverTimestamp()
+    }, { merge: true }).catch(err => console.warn("Could not update match country:", err?.message || err));
+  } catch (err) {
+    console.warn("Could not detect account country:", err?.message || err);
+  } finally {
+    if (countryLookupInProgressForUid === user.uid) countryLookupInProgressForUid = "";
+  }
+}
+
+async function updateAccountSignedInView(user) {
+  if (!accountCardEl) return;
+  accountCardEl.classList.toggle("is-signed-in", !!user);
+  if (!user) { currentAccountDisplayName = ""; currentAccountCountry = ""; currentAccountCountryName = ""; currentAccountCountryCode = ""; return; }
+  let displayName = user.displayName || "";
+  currentAccountCountry = "";
+  currentAccountCountryName = "";
+  currentAccountCountryCode = "";
+  try {
+    const profileSnap = await getDoc(doc(accountDb, "users", user.uid));
+    if (profileSnap.exists()) {
+      const profile = profileSnap.data() || {};
+      displayName = profile.name || profile.displayName || profile.fullName || displayName;
+      const savedCountryName = profile.countryName || "";
+      const savedCountryCode = profile.countryCode || "";
+      if (savedCountryName && /^[A-Z]{2}$/i.test(savedCountryCode)) {
+        currentAccountCountryName = savedCountryName;
+        currentAccountCountryCode = savedCountryCode.toUpperCase();
+        currentAccountCountry = `${countryFlagFromCode(currentAccountCountryCode)} ${savedCountryName}`.trim();
+      }
+    }
+  } catch (err) { console.warn("Could not load account name:", err); }
+  if (!displayName) displayName = (user.email || "MILAN User").split("@")[0];
+  currentAccountDisplayName = displayName;
+  if (!currentAccountCountry) await detectAndSaveAccountCountry(user);
+  const initial = Array.from(displayName.trim())[0] || "U";
+  if (accountAvatarEl) {
+    accountAvatarEl.textContent = initial.toUpperCase();
+    if (user.photoURL) {
+      accountAvatarEl.textContent = "";
+      accountAvatarEl.style.backgroundImage = `url("${user.photoURL}")`;
+      accountAvatarEl.style.backgroundSize = "cover";
+      accountAvatarEl.style.backgroundPosition = "center";
+    } else {
+      accountAvatarEl.style.backgroundImage = "";
+    }
+  }
+  if (accountUserNameEl) accountUserNameEl.textContent = user.email || "Email unavailable";
+}
 
 async function handleAuthAction(mode) {
   const email = (accountEmailEl?.value || "").trim();
@@ -1713,23 +2083,30 @@ document.getElementById("reportSubmit")?.addEventListener("click", async () => {
 });
 
 document.getElementById("end")?.addEventListener("click", async () => {
-  // End means stop searching until the user explicitly presses Next.
+  // Freeze the searching layer and swap to the static ended screen immediately.
   matchingStoppedByUser = true;
   if (matchPollTimer) { clearInterval(matchPollTimer); matchPollTimer = null; }
   if (queueUnsub) { queueUnsub(); queueUnsub = null; }
   setMatchLoader(false);
+  if (matchLoaderEl) {
+    matchLoaderEl.classList.remove("is-active");
+    matchLoaderEl.style.setProperty("display", "none", "important");
+  }
+  restoreRemotePlaceholder("Video Room", "Call ended");
+  updateStatus("Call ended · Click Next to start a new match");
+  if (chatInputEl) chatInputEl.disabled = true;
+
+  // Finish network/session cleanup after the visible screen has already changed.
   finishPreviewSession();
   window.milanMedia?.stop?.();
   await closeServerSession(currentPreviewSession());
   await clearMyQueueDoc();
   await leaveCurrentRoom(true);
-  restoreRemotePlaceholder("Video Room", "Call ended");
-  updateStatus("Call ended · Click Next to start a new match");
-  if (chatInputEl) chatInputEl.disabled = true;
 });
 
 document.getElementById("next")?.addEventListener("click", async () => {
   matchingStoppedByUser = false;
+  if (matchLoaderEl) matchLoaderEl.style.removeProperty("display");
   finishPreviewSession();
   startPreviewSession();
   await leaveCurrentRoom(true);
@@ -1782,14 +2159,18 @@ window.addEventListener("milan-before-exit", async () => {
   await closeServerSession(currentPreviewSession());
 });
 
+function hasMilanAgeGatePassed(user = signedInUser) {
+  try { return !!user && localStorage.getItem("milanAgeGatePassed_" + user.uid) === "yes"; } catch (_) { return false; }
+}
+
 window.addEventListener("milan-age-gate-passed", async () => {
-  if (!signedInUser || sessionStorage.getItem("milanAgeGatePassed") !== "yes") return;
+  if (!signedInUser || !hasMilanAgeGatePassed(signedInUser)) return;
   try {
     await createServerSession(signedInUser, currentPreviewSession());
     await startMatching();
     if (!matchPollTimer) {
       matchPollTimer = setInterval(() => {
-        if (!matchingStoppedByUser && signedInUser && sessionStorage.getItem("milanAgeGatePassed") === "yes" && !currentRoomId && !matchingBusy) startMatching();
+        if (!matchingStoppedByUser && signedInUser && hasMilanAgeGatePassed(signedInUser) && !currentRoomId && !matchingBusy) startMatching();
       }, 4000);
     }
   } catch (err) {
@@ -1812,18 +2193,33 @@ window.addEventListener("milan-gender-change", async () => {
 
 onAuthStateChanged(accountAuth, async (user) => {
   signedInUser = user || null;
-  if (accountLogoutBtn) accountLogoutBtn.style.display = signedInUser ? "block" : "none";
+  window.__milanCurrentUid = signedInUser?.uid || "";
+  if (signedInUser) {
+    try {
+      if (localStorage.getItem("milanAgeGatePendingAccount") === "yes") {
+        localStorage.setItem("milanAgeGatePassed_" + signedInUser.uid, "yes");
+        localStorage.removeItem("milanAgeGatePendingAccount");
+      }
+    } catch (_) {}
+  }
+  await updateAccountSignedInView(signedInUser);
   if (userBadgeEl) {
-    userBadgeEl.textContent = signedInUser ? (signedInUser.email || signedInUser.uid.slice(0, 8)) : "Not signed in";
+    userBadgeEl.textContent = signedInUser ? (currentAccountDisplayName || signedInUser.displayName || signedInUser.uid.slice(0, 8)) : "Not signed in";
   }
   if (signedInUser) {
     await loadBlockedUsers(signedInUser.uid);
-    if (sessionStorage.getItem("milanAgeGatePassed") === "yes") {
+    if (hasMilanAgeGatePassed(signedInUser)) {
+      if (document.body.classList.contains("welcome-view-active")) {
+        document.body.classList.remove("welcome-view-active");
+        startPreviewSession();
+        window.scrollTo({ top: 0, behavior: "instant" });
+        ensureLocalMedia();
+      }
       await createServerSession(signedInUser, currentPreviewSession());
       await startMatching();
       if (!matchPollTimer) {
         matchPollTimer = setInterval(() => {
-          if (!matchingStoppedByUser && signedInUser && sessionStorage.getItem("milanAgeGatePassed") === "yes" && !currentRoomId && !matchingBusy) {
+          if (!matchingStoppedByUser && signedInUser && hasMilanAgeGatePassed(signedInUser) && !currentRoomId && !matchingBusy) {
             startMatching();
           }
         }, 4000);
@@ -1845,5 +2241,33 @@ onAuthStateChanged(accountAuth, async (user) => {
   }
 });
 </script>
+
+<div class="milan-theme-widget" id="milanThemeWidget">
+  <button class="milan-theme-trigger" id="milanThemeTrigger" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Choose app theme">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-1-.8-1.8-1.8-1.8H17a2 2 0 0 1-2-2V7.8A4.8 4.8 0 0 0 10.2 3H12Z"/><path d="M7.5 12h.01M10 7.5h.01M14.5 7.5h.01M17 14.5h.01"/></svg>
+    <span id="milanThemeLabel">Theme</span> ▾
+  </button>
+  <div class="milan-theme-menu" id="milanThemeMenu" role="menu" aria-label="Theme options">
+    <button type="button" data-theme-choice="dark" role="menuitemradio">🌙 Dark mode</button>
+    <button type="button" data-theme-choice="light" role="menuitemradio">☀️ Light mode</button>
+    <button type="button" data-theme-choice="system" role="menuitemradio">⚙️ System default</button>
+  </div>
+</div>
+<script>
+(function(){
+  const root=document.documentElement, trigger=document.getElementById('milanThemeTrigger'), menu=document.getElementById('milanThemeMenu'), label=document.getElementById('milanThemeLabel');
+  if(!trigger||!menu)return;
+  const media=window.matchMedia?window.matchMedia('(prefers-color-scheme: light)'):null;
+  function saved(){try{return localStorage.getItem('milanThemePreference')||'dark'}catch(e){return 'dark'}}
+  function apply(choice){const resolved=choice==='system'?(media&&media.matches?'light':'dark'):choice;root.setAttribute('data-theme',resolved);label.textContent=choice==='system'?'System':choice==='light'?'Light':'Dark';menu.querySelectorAll('[data-theme-choice]').forEach(b=>b.setAttribute('aria-checked',String(b.dataset.themeChoice===choice)));}
+  function choose(choice){try{localStorage.setItem('milanThemePreference',choice)}catch(e){}apply(choice);menu.classList.remove('open');trigger.setAttribute('aria-expanded','false')}
+  trigger.addEventListener('click',()=>{const open=menu.classList.toggle('open');trigger.setAttribute('aria-expanded',String(open))});
+  menu.querySelectorAll('[data-theme-choice]').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.themeChoice)));
+  document.addEventListener('click',e=>{if(!document.getElementById('milanThemeWidget').contains(e.target)){menu.classList.remove('open');trigger.setAttribute('aria-expanded','false')}});
+  if(media){const onChange=()=>{if(saved()==='system')apply('system')};if(media.addEventListener)media.addEventListener('change',onChange);else if(media.addListener)media.addListener(onChange)}
+  apply(saved());
+})();
+</script>
+
 </body>
 </html>
