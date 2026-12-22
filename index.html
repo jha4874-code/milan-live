@@ -734,47 +734,86 @@ document.getElementById('switchCamera')?.addEventListener('click', async () => {
     return;
   }
   switchButton.disabled = true;
+  let candidateStream = null;
   try {
-    if (!mediaStream) {
+    if (!mediaStream || !mediaStream.getVideoTracks().some(t => t.readyState === 'live')) {
       cameraOn = true;
       if (!await ensureLocalMedia()) return;
     }
-    const oldTrack = mediaStream?.getVideoTracks()[0];
+
+    const oldTrack = mediaStream.getVideoTracks()[0];
+    if (!oldTrack) throw new Error('The current camera is not active.');
+    const settings = oldTrack.getSettings ? oldTrack.getSettings() : {};
+    const currentDeviceId = settings.deviceId || '';
+    const currentFacing = settings.facingMode || '';
+    const nextFacing = currentFacing === 'environment' ? 'user' : 'environment';
     let nextTrack = null;
-    let devices = [];
-    try { devices = (await navigator.mediaDevices.enumerateDevices()).filter(d => d.kind === 'videoinput'); } catch (_) {}
-    const currentDeviceId = oldTrack?.getSettings?.().deviceId || '';
-    const otherDevice = devices.find(d => d.deviceId && d.deviceId !== currentDeviceId);
-    let newStream;
-    if (otherDevice) {
-      newStream = await navigator.mediaDevices.getUserMedia({
-        video: { deviceId: { exact: otherDevice.deviceId } }, audio: false
+    let switchError = null;
+
+    // Prefer an explicit front/back request. This is the most reliable route on phones.
+    try {
+      candidateStream = await navigator.mediaDevices.getUserMedia({
+        video: { facingMode: { exact: nextFacing } },
+        audio: false
       });
-    } else {
-      const facing = oldTrack?.getSettings?.().facingMode;
-      const nextFacing = facing === 'user' ? 'environment' : 'user';
-      newStream = await navigator.mediaDevices.getUserMedia({
-        video: { facingMode: { ideal: nextFacing } }, audio: false
-      });
+      nextTrack = candidateStream.getVideoTracks()[0] || null;
+      const got = nextTrack?.getSettings?.() || {};
+      // Do not accept the same physical camera if the browser ignored the constraint.
+      if (nextTrack && currentDeviceId && got.deviceId === currentDeviceId) {
+        nextTrack.stop();
+        candidateStream.getTracks().forEach(t => t.stop());
+        candidateStream = null;
+        nextTrack = null;
+      }
+    } catch (error) {
+      switchError = error;
+      if (candidateStream) candidateStream.getTracks().forEach(t => t.stop());
+      candidateStream = null;
     }
-    nextTrack = newStream.getVideoTracks()[0];
-    if (!nextTrack) throw new Error('No alternate camera is available on this device.');
+
+    // Fallback for laptops / browsers that expose cameras by deviceId instead.
+    if (!nextTrack) {
+      const devices = (await navigator.mediaDevices.enumerateDevices())
+        .filter(d => d.kind === 'videoinput' && d.deviceId && d.deviceId !== currentDeviceId);
+      if (devices.length) {
+        candidateStream = await navigator.mediaDevices.getUserMedia({
+          video: { deviceId: { exact: devices[0].deviceId } },
+          audio: false
+        });
+        nextTrack = candidateStream.getVideoTracks()[0] || null;
+      }
+    }
+
+    if (!nextTrack) {
+      if (switchError) throw switchError;
+      throw new Error('No other camera is available on this device.');
+    }
+
     nextTrack.enabled = cameraOn;
-    // The camera UI script and WebRTC module have separate scopes.
-    // Use the bridge exposed by the WebRTC module instead of referencing rtcPeer here.
-    if (typeof window.__milanReplaceLocalVideoTrack === 'function') {
-      await window.__milanReplaceLocalVideoTrack(nextTrack);
-    }
-    const audioTracks = mediaStream.getAudioTracks();
-    if (oldTrack) {
-      mediaStream.removeTrack(oldTrack);
-      oldTrack.stop();
-    }
+
+    // Replace the WebRTC sender when a live peer connection exists.
+    // If no sender exists yet, updating mediaStream keeps the preview correct;
+    // the existing peer setup will use this stream when it adds tracks.
+    const replaced = await window.__milanReplaceLocalVideoTrack?.(nextTrack);
+
+    mediaStream.removeTrack(oldTrack);
     mediaStream.addTrack(nextTrack);
+    oldTrack.stop();
+
+    // Stop any unused tracks from the temporary capture, but keep the selected video track.
+    if (candidateStream) {
+      candidateStream.getTracks().forEach(track => {
+        if (track !== nextTrack) track.stop();
+      });
+    }
+
     localPreview.srcObject = mediaStream;
+    localPreview.classList.add('is-active');
+    if (localPlaceholder) localPlaceholder.classList.add('is-hidden');
     await localPreview.play().catch(() => {});
-    updateStatus('Camera switched.');
+    updateStatus(replaced === false ? 'Camera switched (preview).' : 'Camera switched.');
   } catch (error) {
+    if (candidateStream) candidateStream.getTracks().forEach(t => t.stop());
     updateStatus(error.name === 'NotFoundError' || error.name === 'OverconstrainedError'
       ? 'No other camera is available on this device.'
       : 'Could not switch camera: ' + (error.message || 'Please check camera permission.'));
